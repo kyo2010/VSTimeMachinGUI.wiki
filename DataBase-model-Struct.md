@@ -51,3 +51,5 @@
 [TRANSPONDER] код транспондера (может отличаться)<br/>
 [CHANNEL] канал<br/>
 
+Список всех таблиц базы данных в виде классов
+https://github.com/kyo2010/VSTimeMachinGUI/tree/master/src/vs/time/kkv/models
