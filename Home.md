@@ -3,6 +3,9 @@ Welcome to the VS Time Machin GUI wiki!
 # Registration
 ![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/registration.png?raw=true)
 
+# Register
+![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/reg.png?raw=true)
+
 # Race
 ![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/GroupByStage.png?raw=true)
 
