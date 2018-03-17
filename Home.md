@@ -1,19 +1,19 @@
 Welcome to the VS Time Machin GUI wiki!
 
 # Registration
-![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/registration.png?raw=true)
+![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/registration.png?raw=true)
 
 # Register
-![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/reg.png?raw=true)
+![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/reg.png?raw=true)
 
 # Race
-![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/GroupByStage.png?raw=true)
+![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/GroupByStage.png?raw=true)
 
 # Stage Control
-![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/CreateStage.png?raw=true)
+![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/CreateStage.png?raw=true)
 
 # VS Timemachine Settings
-![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master/help/settings.png?raw=true)
+![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/settings.png?raw=true)
 
 ### SQL lite struct
 https://github.com/kyo2010/VSTimeMachinGUI/wiki/Database-model-struct
