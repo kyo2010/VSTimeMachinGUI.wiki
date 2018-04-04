@@ -4,7 +4,7 @@ Welcome to the VS Time Machin GUI wiki!
 https://github.com/kyo2010/VSTimeMachinGUI/raw/master2/!dis/DroneRacingSystem.zip
 
 # GNU General Public License
-https://github.com/kyo2010/VSTimeMachinGUI/wiki/GNU
+https://github.com/kyo2010/VSTimeMachinGUI/wiki/GNU-GENERAL-PUBLIC-LICENSE
 
 # Registration
 ![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/registration.png?raw=true)
