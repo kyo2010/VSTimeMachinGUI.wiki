@@ -3,7 +3,7 @@
 ## Install RHVoice
 > sudo add-apt-repository ppa:linvinus/rhvoice  
 > sudo apt-get update  
-> sudo apt-get install speech-dispatcher-rhvoice rhvoice-russian  
+> sudo apt-get install speech-dispatcher-rhvoice rhvoice-russian  <
 For English  
 > sudo apt-get install rhvoice-english
 More info : https://launchpad.net/~linvinus/+archive/ubuntu/rhvoice  
