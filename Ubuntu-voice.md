@@ -8,7 +8,7 @@ sudo apt-get install rhvoice-english если нужен и английский
 More info -> https://launchpad.net/~linvinus/+archive/ubuntu/rhvoice
 ## Change a system "say" command.
 Create file "say.sh" and copy text:
-`echo "$1" | spd-say -o rhvoice -l ru -e -t female1`
+> echo "$1" | spd-say -o rhvoice -l ru -e -t female1
 
 Сохраняем закрываем.
 далее открываем терминал:
