@@ -58,4 +58,4 @@ Save and check.
 > sudo cp –i XXX "/usr/share/applicatios/VS Time Mashine"  
 Please find "VS Time Mashine" in the Launcher  
 
-###Big Thank you Pavel Dechatar for this manual
+###Big Thank you Pavel Dekhtyar for this manual
