@@ -4,8 +4,10 @@
 > sudo add-apt-repository ppa:linvinus/rhvoice  
 > sudo apt-get update  
 > sudo apt-get install speech-dispatcher-rhvoice rhvoice-russian  
-> sudo apt-get install rhvoice-english если нужен и английский  
-More info -> https://launchpad.net/~linvinus/+archive/ubuntu/rhvoice  
+For English  
+> sudo apt-get install rhvoice-english
+More info : https://launchpad.net/~linvinus/+archive/ubuntu/rhvoice  
+
 ## Change a system "say" command.
 Create file "say.sh" and copy text:  
 > echo "$1" | spd-say -o rhvoice -l ru -e -t female1  
