@@ -1,7 +1,7 @@
 Welcome to the VS Time Machin GUI wiki!
 
 # Download Windows/MAC/Ubuntu version:
-https://github.com/kyo2010/VSTimeMachinGUI/raw/master2/!dis/DroneRacingSystem.zip
+http://www.jteam.ru/vsTeam/DroneRacingSystem.zip
 
 ## Registration
 ![](https://github.com/kyo2010/VSTimeMachinGUI/blob/master2/help/registration.png?raw=true)
